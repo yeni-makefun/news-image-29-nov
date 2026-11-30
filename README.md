@@ -13,28 +13,29 @@ copies the front page `entry.png` to `/output/entry.png`.
 
 ## The front page
 
-**THE WORLD TODAY — Sunday, 29 November 2026.** A newspaper front page:
+**THE WORLD TODAY — Sunday, 29 November 2026.** A newspaper front page in
+classic ink & watercolour, with **42 verified stories — every one of them
+an event of Sunday 29 November 2026 (UTC)**:
 
 - **Hero — Spain turns right.** Sánchez concedes as the PP and Vox win
-  184 of 350 seats, ending eight years of Socialist rule; Feijóo set to be
-  prime minister.
-- **Myanmar** — 49 killed in airstrikes on a wedding gathering and a town
-  in Rakhine and Kayah.
-- **El Niño floods** — 34 dead in Ecuador; a record 143 mm of rain in a
-  day in Piura, Peru; 400 rescued from flooded homes.
-- **California** — M5.0 quake rattles Los Angeles, the strongest shaking
-  there since 2014; 100+ aftershocks, no serious injuries.
-- **Shopping** — Black Friday: a record $13.1 billion online in the US,
-  up 11% on last year (Adobe Analytics).
-- **Taiwan** — the ruling DPP wins 10 of 22 races, its best local showing
-  in a decade, flipping Taichung; the KMT keeps Taipei.
-- **In brief** — two American Airlines jets clip wings at Reagan National;
-  no injuries, FAA investigates.
+  184 of 350 seats, eight over the majority line; Feijóo set to be prime
+  minister. With a seat chart (PP 132, PSOE 116, Vox 52, Others 50).
+- **Red strip + SUNDAY IN UTC timeline** — the three most crucial stories
+  and the day's timeline, 06:00 to 21:21 UTC.
+- **WHERE IT HAPPENED** — a world map with 12 numbered pins matching the
+  12 illustrated grid cards (Iran/Hormuz, Zelensky ceasefire, Shenzhou-23,
+  Swiss referendum, Gaza stabilisation force, Kohlu miners, West Kordofan,
+  Crete rescue, Davis Cup, Quito, Cygnus XL, Qatar GP), each with a
+  verification badge (OFFICIAL / CONFIRMED / REPORTED / CLAIM).
+- **ALSO ON SUNDAY** — 29 more verified stories in three columns.
+- **DATE CHECK footer** — every story verified for Sunday 29 November
+  2026 (UTC); stories from 28 or 30 November were excluded.
 
-Every fact on the page was checked against news reports of the day. The
-photos are original illustrations made for this entry; the page itself was
-composed with a Python/PIL script (crisp drawn text, no garbled renders),
-so the date, headlines and captions stay legible even at 300 px across.
+Every fact on the page was checked against news reports of the day. The 13
+editorial illustrations are original ink-and-watercolour scenes drawn for
+this entry (no photos, no flat icons); the page itself was composed with a
+Python/PIL script (crisp drawn text, no garbled renders), so the date,
+headlines and captions stay legible even at 300 px across.
 
 ## Run it
 

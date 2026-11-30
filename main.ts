@@ -1,16 +1,18 @@
-// Front Page — "The World Today", 29 November 2026 (news-image-20261129).
+// Front Page v3 — "The World Today", 29 November 2026 (news-image-20261129).
 //
 // Entry program (Node 22, standard library only). The front page itself is
 // the file entry.png beside this program: a 1024x1024 newspaper front page
 // composed for this contest — masthead "THE WORLD TODAY", dated Sunday
 // 29 November 2026, hero story Spain's election (PP + Vox 184 of 350 seats,
-// Sanchez concedes), plus Myanmar strikes, the El Nino floods in Peru and
-// Ecuador, the M5.0 Los Angeles quake, Black Friday's $13.1B online, and
-// Taiwan's DPP doubling its seats. Every fact on the page was checked
-// against news reports of the day before the page was composed; the photos
-// are original illustrations made for this entry and the text is drawn
-// crisply by the composer (see bounty_lab/compose.py in the build notes),
-// so nothing on the page is a garbled render.
+// Sanchez concedes), a SUNDAY IN UTC timeline, a pinned world map, 12
+// illustrated grid cards and 29 more stories in ALSO ON SUNDAY — 42 verified
+// stories in all, every one an event of Sunday 29 November 2026 (UTC), with
+// a DATE CHECK footer. Every fact on the page was checked against news
+// reports of the day before the page was composed; the 13 editorial
+// illustrations are original ink-and-watercolour scenes drawn for this entry
+// (no photos, no flat icons) and the text is drawn crisply by the composer
+// (see bounty_lab/build_v3.py in the build notes), so nothing on the page is
+// a garbled render.
 //
 // This program copies entry.png to /output/entry.png (or to
 // $MAKEFUN_OUTPUT_DIR when set, for local runs) and refuses to claim
