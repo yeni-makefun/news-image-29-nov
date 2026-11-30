@@ -19,13 +19,14 @@
 //
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { copyFileSync, existsSync, readFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join, resolve } from "node:path";
 
 const MAX_BYTES = 1_048_576;
 const MAX_SIDE = 1024;
 
-const here = new URL(".", import.meta.url).pathname;
+const here = dirname(fileURLToPath(import.meta.url));
 const source = resolve(here, "entry.png");
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.png");
@@ -42,6 +43,10 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
+// The grader's /output exists in the sandbox, but a local run with
+// MAKEFUN_OUTPUT_DIR pointing somewhere new should not fail on a
+// missing directory: create it first.
+mkdirSync(outDir, { recursive: true });
 copyFileSync(source, target);
 const { width, height } = pngSize(bytes);
 console.log(`main.ts: wrote ${target} (${bytes.length} bytes, ${width}x${height})`);
